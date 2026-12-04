@@ -1,26 +1,25 @@
 {
-  "date": "2026-12-03T06:27:09.064493",
+  "date": "2026-12-04T14:26:58.483689",
   "tickers": [
     "CALM",
     "DTW",
+    "CMSA",
     "GQG.AX",
+    "UNMA",
+    "PDD",
     "QFIN",
     "RPL.AX",
-    "PDD",
     "NICE",
     "SLM",
     "DECK",
     "GRBK",
-    "CMSA",
-    "UNMA",
     "NTES",
-    "BRBR",
     "IBOC",
-    "CBT",
+    "BRBR",
     "MCY",
     "ASR",
-    "NEU",
     "BYD",
+    "CBT",
     "ITUB"
   ]
 }
