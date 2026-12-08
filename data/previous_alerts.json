@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-07T18:39:48.865878",
+  "date": "2026-12-08T17:46:51.623790",
   "tickers": [
-    "DTW",
     "CMSA",
+    "DTW",
     "CALM",
     "GQG.AX",
     "UNMA",
@@ -12,17 +12,18 @@
     "SLM",
     "DECK",
     "GRBK",
-    "PDD",
-    "IBOC",
     "MCY",
+    "CBT",
+    "IBOC",
+    "PDD",
     "NTES",
     "ASR",
-    "CBT",
     "BRBR",
+    "ITUB",
     "HTH",
     "NEU",
+    "HIG",
     "BYD",
-    "CSQ",
-    "ITUB"
+    "CSQ"
   ]
 }
