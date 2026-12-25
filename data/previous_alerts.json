@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24T13:24:02.232731",
+  "date": "2026-12-25T13:11:53.046351",
   "tickers": [
     "CALM",
     "DTW",
@@ -14,22 +14,21 @@
     "DECK",
     "GRBK",
     "CBT",
-    "HTH",
     "MCY",
     "PDD",
     "ASR",
+    "HTH",
     "NTES",
     "TROW",
     "BRBR",
     "ITUB",
     "TRMK",
-    "HIG",
-    "WTM",
-    "PRI",
     "ONB",
     "NEU",
     "GL",
-    "BYD",
+    "HIG",
+    "WTM",
+    "PRI",
     "OZK"
   ]
 }
