@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T13:11:53.029926",
+  "generated": "2026-12-26T12:33:57.312549",
   "total_scanned": 72,
   "ma_periods": {
     "ma_200w": 200,
@@ -2879,7 +2879,7 @@
       "ma_200w_distance_pct": 25.98,
       "ma_200w_below": false,
       "ma_100w_value": 34.4,
-      "ma_100w_distance_pct": 25.82,
+      "ma_100w_distance_pct": 25.81,
       "ma_100w_below": false,
       "ma_52w_value": 36.82,
       "ma_52w_distance_pct": 17.55,
