@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30T13:46:34.004581",
+  "date": "2026-12-31T13:59:17.727931",
   "tickers": [
     "CALM",
     "DTW",
@@ -11,6 +11,7 @@
     "RPL.AX",
     "NICE",
     "SLM",
+    "ASR",
     "DECK",
     "GRBK",
     "CBT",
@@ -18,19 +19,21 @@
     "MCY",
     "PDD",
     "TROW",
-    "ASR",
-    "NTES",
     "ITUB",
     "TRMK",
-    "BRBR",
     "ONB",
     "NEU",
+    "NTES",
     "GL",
     "HIG",
-    "WTM",
+    "BRBR",
     "OZK",
+    "PRI",
+    "WTM",
     "BFH",
+    "ARLP",
     "CSQ",
-    "PRI"
+    "BYD",
+    "HLI.AX"
   ]
 }
